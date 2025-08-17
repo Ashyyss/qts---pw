@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="painel">
+    <h1>Meu Perfil</h1>
+    <img id="fotoPerfil" src="perfil (1).png" alt="Foto de Perfil" class="foto">
+    <input type="file" id="inputFoto" accept="image/*" onchange="alterarFoto()">
+
+    <p><strong>Nome:</strong> <span id="nomeUsuario">Usuário</span></p>
+    <input type="text" id="novoNome" placeholder="Novo nome">
+    <button onclick="alterarNome()">Alterar Nome</button>
+
+    <br><br>
+    <button onclick="sair()">Sair</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

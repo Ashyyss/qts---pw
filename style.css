@@ -1,0 +1,60 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #5a189a, #9d4edd);
+  color: white;
+  text-align: center;
+  padding: 0;
+  margin: 0;
+}
+
+.container, .painel {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 2px solid #b979eb;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 50px auto;
+  width: 300px;
+  box-shadow: 0 0 15px #fcf7ff;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+input {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 80%;
+  border: 2px solid #c77dff;
+  border-radius: 8px;
+  outline: none;
+}
+
+button {
+  background-color: #7b2cbf;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #c77dff;
+}
+
+button:hover {
+  background-color: #9d4edd;
+}
+
+a {
+  color: #c77dff;
+}
+
+.foto {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 3px solid #c77dff;
+  box-shadow: 0 0 15px #c77dff;
+  object-fit: cover;
+}
